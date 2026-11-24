@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Les Cappetta | Strategic Leadership Advisors</title>
-<meta name="description" content="Les Cappetta, former CEO and Chairman of SSP America, advises food, retail, technology and investment firms seeking entry and growth in North American airports.">
+<title>Les Cappetta | Strategic Airport Solutions</title>
+<meta name="description" content="Strategic Airport Solutions, LLC, led by Les Cappetta, former CEO &amp; Chairman of SSP America, assists food, retail and technology firms entering and growing in North American airports.">
 <link rel="canonical" href="https://lescappetta.com/">
 <!-- In review with Les. Delete the next line to let search engines index the site. -->
 <meta name="robots" content="noindex, nofollow">
@@ -14,7 +14,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lescappetta.com/">
-<meta property="og:title" content="Les Cappetta | Strategic Leadership Advisors">
+<meta property="og:title" content="Les Cappetta | Strategic Airport Solutions">
 <meta property="og:description" content="Advice on entering and growing in North American airports, from the former CEO and Chairman of SSP America.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1200&h=630&fit=crop&q=80&auto=format">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,14 +28,15 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "Strategic Leadership Advisors, LLC",
+  "name": "Strategic Airport Solutions, LLC",
+  "alternateName": "SAS, LLC",
   "url": "https://lescappetta.com/",
   "description": "Advises food, retail, technology and investment firms seeking entry and growth in North American airports.",
   "areaServed": "North America",
   "founder": {
     "@type": "Person",
     "name": "Les Cappetta",
-    "jobTitle": "Founder and Principal",
+    "jobTitle": "Principal",
     "sameAs": ["https://www.linkedin.com/in/les-cappetta-3a75bb50/"]
   }
 }
@@ -141,17 +142,22 @@
   }
   .btn-primary { background: var(--amber); color: var(--navy); }
   .btn-primary:hover { background: var(--amber-hover); }
-  .hero-photo { margin: 0; position: relative; min-height: 100%; background: var(--navy-deep); }
-  .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+  .hero-photo {
+    margin: 0; min-height: 100%; background: var(--navy-deep);
+    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); gap: 3px;
+  }
+  .hero-photo .shot { position: relative; overflow: hidden; }
+  .hero-photo .shot-main { grid-column: 1 / -1; }
+  .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; min-height: 0; }
     .hero-copy { padding: 56px var(--gutter) 48px; }
-    .hero-photo { min-height: 0; aspect-ratio: 16 / 10; }
+    .hero-photo { min-height: 0; aspect-ratio: 4 / 3; }
   }
 
   /* Credentials */
   .proof { border-bottom: 1px solid var(--line); }
-  .proof .wrap { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .proof .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .proof-item { padding: 30px 24px; border-left: 1px solid var(--line); }
   .proof-item:first-child { border-left: 0; padding-left: 0; }
   .proof-item strong {
@@ -160,10 +166,9 @@
   }
   .proof-item span { display: block; font-size: 14.5px; line-height: 1.45; color: var(--muted); }
   @media (max-width: 900px) {
-    .proof .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .proof-item { padding: 24px 20px; }
-    .proof-item:nth-child(odd) { border-left: 0; padding-left: 0; }
-    .proof-item:nth-child(n + 3) { border-top: 1px solid var(--line); }
+    .proof .wrap { grid-template-columns: 1fr; }
+    .proof-item { padding: 22px 0; border-left: 0; }
+    .proof-item + .proof-item { border-top: 1px solid var(--line); }
   }
 
   /* Shared section type */
@@ -173,13 +178,15 @@
     line-height: 1.12; letter-spacing: -0.015em; color: var(--ink); margin: 0;
   }
 
+  .section h2.strong { font-weight: 600; }
+
   /* About */
   .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 32px 64px; }
   .about-intro { font-size: clamp(1.15rem, 1.6vw, 1.3rem); line-height: 1.55; color: var(--ink); margin: 0; }
   .about-intro + p { margin: 20px 0 0; color: var(--muted); }
   .focus { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: clamp(48px, 6vw, 72px) 0 0; padding: 0; list-style: none; }
   .focus li { border-top: 2px solid var(--navy); padding-top: 20px; }
-  .focus h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 0 0 8px; }
+  .focus h3 { font-size: 21px; font-weight: 700; color: var(--ink); margin: 0 0 10px; }
   .focus p { margin: 0; font-size: 16px; color: var(--muted); }
   @media (max-width: 900px) {
     .about-grid { grid-template-columns: 1fr; }
@@ -193,7 +200,7 @@
   .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
   .card figure { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 2px; background: #e6e2d9; }
   .card img { width: 100%; height: 100%; object-fit: cover; }
-  .card h3 { font-size: 17px; font-weight: 600; color: var(--ink); margin: 16px 0 4px; }
+  .card h3 { font-size: 18px; font-weight: 700; color: var(--ink); margin: 16px 0 6px; }
   .card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
   @media (max-width: 900px) {
     .advise-head { display: block; }
@@ -250,7 +257,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#main">Strategic Leadership Advisors</a>
+    <a class="brand" href="#main">Strategic Airport Solutions</a>
     <nav class="nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#les">Les Cappetta</a>
@@ -262,53 +269,57 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <h1 id="hero-title">Experienced counsel for business in North America’s airports.</h1>
-      <p class="lede">Strategic Leadership Advisors helps food, retail, technology and investment firms enter and grow in the airport channel. The firm is led by <strong>Les Cappetta</strong>, former CEO and Chairman of SSP America.</p>
+      <h1 id="hero-title">Experienced Advisor for Business in North American Airports.</h1>
+      <p class="lede">Strategic Airport Solutions, LLC (SAS, LLC) assists food, retail and technology firms entering and growing in the airport channel. The firm is led by industry executive <strong>Les Cappetta</strong>, former CEO &amp; Chairman of SSP America, and Past Chairman of Airports Council International – North America Associates’ Board of Directors.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#contact">Contact Les</a>
       </div>
     </div>
     <figure class="hero-photo">
-      <img
-        src="https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1400&q=75&auto=format"
-        srcset="https://images.unsplash.com/photo-1542296332-2e4473faf563?w=800&q=75&auto=format 800w,
-                https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1400&q=75&auto=format 1400w,
-                https://images.unsplash.com/photo-1542296332-2e4473faf563?w=2000&q=75&auto=format 2000w"
-        sizes="(min-width: 901px) 48vw, 100vw"
-        alt="A passenger jet parked at an airport gate at sunset"
-        fetchpriority="high">
+      <div class="shot shot-main">
+        <img
+          src="https://images.unsplash.com/photo-1542296332-2e4473faf563?fit=crop&crop=focalpoint&fp-x=0.586&fp-y=0.42&q=75&auto=format&w=1400&h=1120"
+          srcset="https://images.unsplash.com/photo-1542296332-2e4473faf563?fit=crop&crop=focalpoint&fp-x=0.586&fp-y=0.42&q=75&auto=format&w=800&h=640 800w,
+                  https://images.unsplash.com/photo-1542296332-2e4473faf563?fit=crop&crop=focalpoint&fp-x=0.586&fp-y=0.42&q=75&auto=format&w=1400&h=1120 1400w,
+                  https://images.unsplash.com/photo-1542296332-2e4473faf563?fit=crop&crop=focalpoint&fp-x=0.586&fp-y=0.42&q=75&auto=format&w=2000&h=1600 2000w"
+          sizes="(min-width: 901px) 48vw, 100vw"
+          style="object-position: 50% 20%"
+          alt="A passenger jet parked at an airport gate at sunset"
+          fetchpriority="high">
+      </div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1783447036642-90a65ff85a0f?w=800&h=600&fit=crop&q=75&auto=format" alt="A busy restaurant and bar"></div>
+      <div class="shot"><img src="https://images.unsplash.com/photo-1771575521625-0a775a8877e6?w=800&h=600&fit=crop&q=75&auto=format" alt="Shelves of bottles in a duty free shop"></div>
     </figure>
   </section>
 
   <section class="proof" aria-label="Highlights">
     <div class="wrap">
-      <div class="proof-item"><strong>Former CEO and Chairman</strong><span>SSP America</span></div>
-      <div class="proof-item"><strong>$125M to $1.2B+</strong><span>SSP America’s annual revenue, from 2007 to today</span></div>
-      <div class="proof-item"><strong>Past Chairman</strong><span>Airports Council International–North America Associates Board</span></div>
-      <div class="proof-item"><strong>Former executive</strong><span>HMSHost, the industry’s largest operator</span></div>
+      <div class="proof-item"><strong>Former CEO &amp; Chairman</strong><span>SSP America, a multibillion-dollar, leading airport concessions development firm</span></div>
+      <div class="proof-item"><strong>Past Chairman</strong><span>ACI – North America Associates’ Board, supporting more than 400 enterprises conducting business in North American airports</span></div>
+      <div class="proof-item"><strong>Former Banking &amp; Service Industry Executive</strong><span>American Security Bank, Marriott Hotels &amp; Resorts and HMSHost</span></div>
     </div>
   </section>
 
   <section class="section" id="about" aria-labelledby="about-title">
     <div class="wrap">
       <div class="about-grid">
-        <h2 id="about-title">About the firm</h2>
+        <h2 id="about-title" class="strong">About Strategic Airport Solutions</h2>
         <div>
-          <p class="about-intro">Strategic Leadership Advisors advises food, retail, technology and investment firms seeking entry and growth in North American airports.</p>
-          <p>The firm concentrates on major gateway airports and large public development programs. Every engagement is led personally by Les Cappetta.</p>
+          <p class="about-intro">Strategic Airport Solutions advises food, retail, technology and investment firms seeking entry and growth in North American airports.</p>
+          <p>The firm concentrates on major gateway airports, large public development programs and alternative financing solutions. Every engagement is led personally by Les Cappetta, SAS principal.</p>
         </div>
       </div>
       <ul class="focus">
         <li>
-          <h3>Concept placement</h3>
-          <p>Matching food, retail and service concepts with the right airports, terminals and locations, and positioning them to win.</p>
+          <h3>Strategic Planning</h3>
+          <p>Employing a structured process to access, prioritize, and allocate resources, maximizing airport revenue, traveler satisfaction and city economics.</p>
         </li>
         <li>
-          <h3>Real estate development</h3>
+          <h3>Real Estate Development</h3>
           <p>Planning, design and construction of concession programs, from the first proposal through opening day.</p>
         </li>
         <li>
-          <h3>Alternative funding</h3>
+          <h3>Alternative Funding</h3>
           <p>Sourcing capital beyond conventional lenders for airport and public development projects.</p>
         </li>
       </ul>
@@ -318,29 +329,29 @@
   <section class="section advise" aria-labelledby="advise-title">
     <div class="wrap">
       <div class="advise-head">
-        <h2 id="advise-title">Who we advise</h2>
-        <p>Companies that want a place in North America’s airports, and the investors behind them.</p>
+        <h2 id="advise-title">Who We Advise</h2>
+        <p>Businesses seeking to enter or expand within North American airports, and investors supporting their growth.</p>
       </div>
       <ul class="cards">
         <li class="card">
-          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1627750673161-02af15c7c722?w=720&h=540&fit=crop&q=75&auto=format" alt="Dining area beside the sloped windows of an airport terminal"></figure>
-          <h3>Food and beverage</h3>
-          <p>Restaurant groups and brands placing concepts in airport programs.</p>
+          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1778940517363-ddf1e954cfc8?w=720&h=540&fit=crop&q=75&auto=format" alt="A busy, crowded restaurant"></figure>
+          <h3>Food &amp; Beverage</h3>
+          <p>Restaurant groups and select brands, situating the best concepts in airport program locations.</p>
         </li>
         <li class="card">
-          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1740064038442-eb57564d7e33?w=720&h=540&fit=crop&crop=left&q=75&auto=format" alt="Entrance to an airport duty free shop"></figure>
-          <h3>Retail and duty free</h3>
-          <p>Specialty retail, travel essentials and duty free operators.</p>
+          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1788609929879-61cbc2152123?w=720&h=540&fit=crop&q=75&auto=format" alt="Shops along a modern airport concourse"></figure>
+          <h3>Retail &amp; Duty Free</h3>
+          <p>Specialty retail, travel convenience and duty free operators.</p>
         </li>
         <li class="card">
-          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1573076978602-a16914734d61?w=720&h=540&fit=crop&q=75&auto=format" alt="Wayfinding signs in an airport terminal"></figure>
-          <h3>Technology and services</h3>
-          <p>Products and services built for airports, airlines and travelers.</p>
+          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1490430657723-4d607c1503fc?w=720&h=540&fit=crop&q=75&auto=format" alt="An airport departures board"></figure>
+          <h3>Technology &amp; Service Providers</h3>
+          <p>Products and services which enable airports, airlines and travelers.</p>
         </li>
         <li class="card">
-          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1715268358642-fdab48114710?w=720&h=540&fit=crop&q=75&auto=format" alt="Aerial view of an airport with aircraft at the gates"></figure>
-          <h3>Investment firms</h3>
-          <p>Investors backing airport and public development projects.</p>
+          <figure><img loading="lazy" src="https://images.unsplash.com/photo-1727883384683-231453ce29a7?w=720&h=540&fit=crop&q=75&auto=format" alt="The Charging Bull statue on Wall Street"></figure>
+          <h3>Investment Firms</h3>
+          <p>Investors backing airport and public development programs.</p>
         </li>
       </ul>
     </div>
@@ -353,10 +364,9 @@
       </figure>
       <div class="bio">
         <h2 id="les-title">Les Cappetta</h2>
-        <p class="role">Founder and Principal, Strategic Leadership Advisors</p>
-        <p>Les Cappetta has been an executive with three of North America’s leading airport concession developers and operators, and has since advised a wide range of companies that have entered and grown in the airport channel.</p>
-        <p>At HMSHost, the industry’s largest operator, he managed development, design and construction, and governmental affairs. In 2007 he became chief executive of Creative Host Services, then a $125 million concessionaire, and led its growth into SSP America. Under his leadership the company opened more than 80 restaurants at airports including New York JFK Terminal 4, Phoenix, San Diego and Houston, and brought The Palm and Shake Shack to JFK. He later served as Chairman of SSP North America. The business now generates more than $1.2 billion a year.</p>
-        <p>He is a past Chairman of the Airports Council International–North America (ACI‑NA) Associates Board and represented the association’s business partners on its Board of Directors. He serves on executive, non-executive and advisory boards, and brings a background in banking and in hotels with Marriott.</p>
+        <p class="role">Principal, Strategic Airport Solutions, LLC</p>
+        <p>Les Cappetta is a recognized aviation industry executive with over 45 years in the banking, service and hospitality industries. Commencing with commercial lending in the 1980s, Les then joined the world’s leading hotel and resort company, serving in multiple senior management and advisory roles in finance, development, and food &amp; beverage. He has been an executive and strategic advisor to three of North America’s top five airport concessions developer/operators, and has since advised a wide range of companies who have entered and prospered in the airport channel.</p>
+        <p>He is a past Chairman of Airports Council International – North America (ACI‑NA) Associates’ Board of Directors, serves on multiple advisory boards, and is a recognized guest speaker in the travel and hospitality industries.</p>
         <a class="text-link" href="https://www.linkedin.com/in/les-cappetta-3a75bb50/" target="_blank" rel="noopener">Full profile on LinkedIn</a>
       </div>
     </div>
@@ -379,7 +389,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <span>© 2026 Strategic Leadership Advisors, LLC</span>
+    <span>© 2026 Strategic Airport Solutions, LLC</span>
     <a href="https://www.linkedin.com/in/les-cappetta-3a75bb50/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </footer>
