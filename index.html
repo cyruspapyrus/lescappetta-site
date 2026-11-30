@@ -117,11 +117,11 @@
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
     background: var(--navy);
     color: var(--on-navy);
-    min-height: clamp(540px, 76vh, 720px);
+    min-height: clamp(520px, calc(100svh - 72px), 720px);
   }
   .hero-copy {
     align-self: center;
-    padding: clamp(56px, 8vw, 112px) clamp(32px, 5vw, 72px) clamp(56px, 8vw, 112px) var(--edge);
+    padding: clamp(40px, 5vw, 80px) clamp(32px, 5vw, 72px) clamp(40px, 5vw, 80px) var(--edge);
   }
   .hero-copy::before {
     content: ""; display: block; width: 48px; height: 3px; background: var(--amber); margin-bottom: 30px;
@@ -144,11 +144,17 @@
   .btn-primary:hover { background: var(--amber-hover); }
   .hero-photo {
     margin: 0; min-height: 100%; background: var(--navy-deep);
-    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr) minmax(0, 1.25fr); gap: 3px;
+    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 3px;
   }
   .hero-photo .shot { position: relative; overflow: hidden; }
   .hero-photo .shot-main { grid-column: 1 / -1; }
   .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  @media (min-width: 901px) and (max-height: 760px) {
+    .hero-copy { padding-top: 28px; padding-bottom: 28px; }
+    .hero-copy::before { margin-bottom: 22px; }
+    .hero h1 { font-size: clamp(2.2rem, 3.9vw, 3.4rem); margin-bottom: 18px; }
+    .lede { margin-bottom: 24px; }
+  }
   @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; min-height: 0; }
     .hero-copy { padding: 56px var(--gutter) 48px; }
@@ -194,8 +200,10 @@
   }
 
   /* Who we advise */
-  .advise { background: var(--paper); }
-  .advise-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 40px; }
+  .advise { background: var(--paper); padding: clamp(44px, 5.5vw, 72px) 0; }
+  #about { padding-bottom: clamp(48px, 6vw, 80px); }
+  #les { padding-top: clamp(48px, 6vw, 80px); }
+  .advise-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
   .advise-head p { margin: 0; max-width: 28em; color: var(--muted); }
   .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
   .card figure { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 2px; background: #e6e2d9; }
@@ -269,8 +277,8 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <h1 id="hero-title">Experienced Advisor for Business in North American Airports.</h1>
-      <p class="lede">Strategic Airport Solutions, LLC (SAS, LLC) assists food, retail and technology firms entering and growing in the airport channel. The firm is led by industry executive <strong>Les Cappetta</strong>, former CEO &amp; Chairman of SSP America, and Past Chairman of Airports Council International – North America Associates’ Board of Directors.</p>
+      <h1 id="hero-title">Experienced Advisor to Businesses in North American Airports.</h1>
+      <p class="lede">Strategic Airport Solutions, LLC (SAS, LLC) assists food, retail and technology firms entering and growing in the airport channel. The firm is led by industry executive <strong>Les Cappetta</strong>, former CEO &amp; Chairman of SSP America, and Past Chairman of Airports Council International – North America (<strong>ACI&#8209;NA</strong>) Associates’ Board of Directors.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#contact">Contact Les</a>
       </div>
@@ -295,8 +303,8 @@
   <section class="proof" aria-label="Highlights">
     <div class="wrap">
       <div class="proof-item"><strong>Former CEO &amp; Chairman</strong><span>SSP America, a multibillion-dollar, leading airport concessions development firm</span></div>
-      <div class="proof-item"><strong>Past Chairman</strong><span>ACI – North America Associates’ Board, supporting more than 400 enterprises conducting business in North American airports</span></div>
-      <div class="proof-item"><strong>Former Banking &amp; Service Industry Executive</strong><span>American Security Bank, Marriott Hotels &amp; Resorts and HMSHost</span></div>
+      <div class="proof-item"><strong>Past Chairman</strong><span>ACI&#8209;NA Associates’ Board supporting more than 400 enterprises conducting business in North American airports</span></div>
+      <div class="proof-item"><strong>Former Banking &amp; Service Industry Executive</strong><span>American Security Bank, Marriott Hotels &amp; Resorts, Host Marriott and HMSHost</span></div>
     </div>
   </section>
 
@@ -312,15 +320,15 @@
       <ul class="focus">
         <li>
           <h3>Strategic Planning</h3>
-          <p>Employing a structured process to assess, prioritize, and allocate resources, maximizing airport revenue, traveler satisfaction and city economics.</p>
+          <p>Employing a structured process to assess, prioritize, and allocate resources, maximizing airport revenue, traveler satisfaction and city economics</p>
         </li>
         <li>
           <h3>Real Estate Development</h3>
-          <p>Planning, design and construction of concession programs, from the first proposal through opening day.</p>
+          <p>Lead the planning, design &amp; construction of hundreds of concessions programs from RFP through project completion</p>
         </li>
         <li>
           <h3>Alternative Funding</h3>
-          <p>Sourcing capital beyond conventional lenders for airport and public development projects.</p>
+          <p>Sourcing capital beyond conventional lenders for airport and public development projects</p>
         </li>
       </ul>
     </div>
@@ -330,28 +338,28 @@
     <div class="wrap">
       <div class="advise-head">
         <h2 id="advise-title">Who We Advise</h2>
-        <p>Businesses seeking to enter or expand within North American airports, and investors supporting their growth.</p>
+        <p>Businesses seeking to enter or expand within North American airports and investors supporting their growth</p>
       </div>
       <ul class="cards">
         <li class="card">
           <figure><img loading="lazy" src="https://images.unsplash.com/photo-1778940517363-ddf1e954cfc8?w=720&h=540&fit=crop&q=75&auto=format" alt="A busy, crowded restaurant"></figure>
           <h3>Food &amp; Beverage</h3>
-          <p>Restaurant groups and select brands, situating the best concepts in airport program locations.</p>
+          <p>Restaurant groups and select brands, situating the best concepts in ideal airport locations</p>
         </li>
         <li class="card">
           <figure><img loading="lazy" src="https://images.unsplash.com/photo-1788609929879-61cbc2152123?w=720&h=540&fit=crop&q=75&auto=format" alt="Shops along a modern airport concourse"></figure>
           <h3>Retail &amp; Duty Free</h3>
-          <p>Specialty retail, travel convenience and duty free operators.</p>
+          <p>Specialty retail, travel convenience and duty free operators</p>
         </li>
         <li class="card">
           <figure><img loading="lazy" src="https://images.unsplash.com/photo-1490430657723-4d607c1503fc?w=720&h=540&fit=crop&q=75&auto=format" alt="An airport departures board"></figure>
           <h3>Technology &amp; Service Providers</h3>
-          <p>Products and services which enable airports, airlines and travelers.</p>
+          <p>Developing products and services which enable airports, airlines and travelers</p>
         </li>
         <li class="card">
           <figure><img loading="lazy" src="https://images.unsplash.com/photo-1727883384683-231453ce29a7?w=720&h=540&fit=crop&q=75&auto=format" alt="The Charging Bull statue on Wall Street"></figure>
           <h3>Investment Firms</h3>
-          <p>Investors backing airport and public development programs.</p>
+          <p>Investors backing airport and public development programs</p>
         </li>
       </ul>
     </div>
@@ -379,7 +387,7 @@
         <p>For airport concessions, development programs and funding.</p>
       </div>
       <ul class="contact-list">
-        <li><span class="label">Email</span><a href="mailto:les.cappetta@airportalliances.com">les.cappetta@airportalliances.com</a></li>
+        <li><span class="label">Email</span><a href="mailto:les@strategicairportsolutions.com">Les@strategicairportsolutions.com</a></li>
         <li><span class="label">Phone</span><a href="tel:+17034624086">703.462.4086</a></li>
         <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/les-cappetta-3a75bb50/" target="_blank" rel="noopener">Les Cappetta on LinkedIn</a></li>
       </ul>
