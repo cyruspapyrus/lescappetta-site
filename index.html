@@ -3,21 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Les Cappetta | Strategic Airport Solutions</title>
-<meta name="description" content="Strategic Airport Solutions, LLC, led by Les Cappetta, former CEO &amp; Chairman of SSP America, assists food, retail and technology firms entering and growing in North American airports.">
+<title>Les Cappetta | Strategic Airport Solutions, LLC</title>
+<meta name="description" content="Strategic Airport Solutions, LLC, led by Les Cappetta, former CEO &amp; Chairman of SSP America, advises businesses entering and growing in North American airports.">
 <link rel="canonical" href="https://lescappetta.com/">
-<!-- In review with Les. Delete the next line to let search engines index the site. -->
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Les Cappetta">
 <meta name="theme-color" content="#0f2238">
 <meta name="color-scheme" content="light">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Strategic Airport Solutions, LLC">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://lescappetta.com/">
-<meta property="og:title" content="Les Cappetta | Strategic Airport Solutions">
-<meta property="og:description" content="Advice on entering and growing in North American airports, from the former CEO and Chairman of SSP America.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1542296332-2e4473faf563?w=1200&h=630&fit=crop&q=80&auto=format">
+<meta property="og:title" content="Les Cappetta | Strategic Airport Solutions, LLC">
+<meta property="og:description" content="Advice for businesses entering and growing in North American airports, from the former CEO &amp; Chairman of SSP America.">
+<meta property="og:image" content="https://lescappetta.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An airliner at the gate at sunset">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Les Cappetta | Strategic Airport Solutions, LLC">
+<meta name="twitter:description" content="Advice for businesses entering and growing in North American airports, from the former CEO &amp; Chairman of SSP America.">
+<meta name="twitter:image" content="https://lescappetta.com/img/og.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,18 +35,43 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Strategic Airport Solutions, LLC",
-  "alternateName": "SAS, LLC",
-  "url": "https://lescappetta.com/",
-  "description": "Advises food, retail, technology and investment firms seeking entry and growth in North American airports.",
-  "areaServed": "North America",
-  "founder": {
-    "@type": "Person",
-    "name": "Les Cappetta",
-    "jobTitle": "Principal",
-    "sameAs": ["https://www.linkedin.com/in/les-cappetta-3a75bb50/"]
-  }
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://lescappetta.com/#firm",
+      "name": "Strategic Airport Solutions, LLC",
+      "alternateName": "SAS, LLC",
+      "url": "https://lescappetta.com/",
+      "image": "https://lescappetta.com/img/og.jpg",
+      "description": "Advises food, retail, technology and investment firms seeking entry and growth in North American airports.",
+      "email": "les@strategicairportsolutions.com",
+      "telephone": "+1-703-462-4086",
+      "areaServed": "North America",
+      "founder": { "@id": "https://lescappetta.com/#les" },
+      "knowsAbout": ["Airport concessions", "Airport food and beverage", "Airport retail and duty free", "Airport real estate development", "Alternative funding for airport projects"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lescappetta.com/#les",
+      "name": "Les Cappetta",
+      "jobTitle": "Principal",
+      "worksFor": { "@id": "https://lescappetta.com/#firm" },
+      "image": "https://lescappetta.com/img/les-cappetta.jpg",
+      "email": "les@strategicairportsolutions.com",
+      "url": "https://lescappetta.com/#les",
+      "sameAs": [
+        "https://www.linkedin.com/in/les-cappetta-3a75bb50/",
+        "https://airportscouncil.org/leadership/les-cappetta-3/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lescappetta.com/#website",
+      "url": "https://lescappetta.com/",
+      "name": "Strategic Airport Solutions, LLC",
+      "publisher": { "@id": "https://lescappetta.com/#firm" }
+    }
+  ]
 }
 </script>
 
