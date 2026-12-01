@@ -59,5 +59,5 @@ If the site gets more pages, add each one to `sitemap.xml`.
   `https://lescappetta.com/sitemap.xml` and request indexing of the home page.
 - **Headshot:** replace `img/les-cappetta.jpg` with a full-size photo from Les. Keep the
   filename, or update the `<img>` and the JSON-LD `image`.
-- **Email:** the site shows `Les@strategicairportsolutions.com`. That domain uses Namecheap
+- **Email:** the site shows `Les.Cappetta@strategicairportsolutions.com`. That domain uses Namecheap
   email forwarding, so check that the forward reaches Les.
